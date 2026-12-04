@@ -13,16 +13,16 @@
   "arc_agi_1": {
    "split": "public evaluation",
    "n": 400,
-   "solved": 2,
-   "accuracy": 0.005,
-   "source": "cain-42-benchmark-arc-agi (this session)"
+   "solved": 10,
+   "accuracy": 0.025,
+   "source": "E280 object-centric DSL, rerun on ARC-AGI-1 evaluation (this session)"
   },
   "arc_agi_2": {
    "split": "public evaluation",
    "n": 120,
    "solved": 0,
    "accuracy": 0.0,
-   "source": "this session; corroborates E280 0/120"
+   "source": "E280 object-centric DSL; corroborates its published 0/120"
   },
   "cladder_v1": {
    "n": 10560,
@@ -47,5 +47,10 @@
  "external_attestations": 0,
  "independent_frontier_metric": false,
  "verdict": "AGI_RSI_SUPERORGANISM_NOT_SUPPORTED_BY_EVIDENCE",
- "note": "The name is an owner-directed research identity and a hypothesis under test, not a measured capability. The mandatory status line remains AGI: NOT ESTABLISHED - RSI: EXPERIMENTAL."
+ "note": "The name is an owner-directed research identity and a hypothesis under test, not a measured capability. The mandatory status line remains AGI: NOT ESTABLISHED - RSI: EXPERIMENTAL.",
+ "real_systems": [
+  "DSL baseline 2/400",
+  "compositional system 3/400",
+  "E280 object-centric DSL 10/400"
+ ]
 }

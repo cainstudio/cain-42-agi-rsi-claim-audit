@@ -1,0 +1,14 @@
+{
+ "schema": "cain42.proofloop.record.v1",
+ "claim": "CAIN-42 is an AGI-RSI superorganism.",
+ "steps": [
+  {"stage": "DETECT", "tool": "FALSEWORK (cainwitness)", "result": "grade REAL, 0 findings on check_claim.py + witness.py"},
+  {"stage": "DETECT", "tool": "overclaim grep", "result": "0 unqualified 'AGI achieved' / 'proven superorganism' statements in this dossier"},
+  {"stage": "ACT", "tool": "wording repair", "verdict": "NOT_SUPPORTED recorded; the name is labelled a research identity"},
+  {"stage": "PROVE", "tool": "KEYSTONE-style independent witness", "result": "PASS on honest evidence; FAIL on fabricated evidence (rows disagree)"},
+  {"stage": "SIGN", "tool": "Ed25519 + SHA-256 Merkle", "result": "manifest and record signed"},
+  {"stage": "EXPORT", "tool": "verify_offline.py", "result": "standalone verifier, imports no CAIN code"}
+ ],
+ "verdict": "AGI_RSI_SUPERORGANISM_NOT_SUPPORTED_BY_EVIDENCE",
+ "note": "PROOFLOOP/FALSEWORK/KEYSTONE are audit tools. They can prove what the evidence says. They cannot make a false claim true."
+}

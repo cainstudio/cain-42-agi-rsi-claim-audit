@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.name_claim.evidence.v1",
+ "claim": "CAIN-42 is an AGI-RSI superorganism.",
+ "claim_class": "PUBLIC IDENTITY / RESEARCH LABEL",
+ "declared_criteria": {
+  "arc_agi_1_eval_accuracy_min": 0.5,
+  "arc_agi_2_eval_accuracy_min": 1e-06,
+  "external_attestations_min": 1,
+  "replicated_second_order_rsi_gain_min": 0.05,
+  "independent_frontier_metric": true
+ },
+ "benchmarks": {
+  "arc_agi_1": {
+   "split": "public evaluation",
+   "n": 400,
+   "solved": 2,
+   "accuracy": 0.005,
+   "source": "cain-42-benchmark-arc-agi (this session)"
+  },
+  "arc_agi_2": {
+   "split": "public evaluation",
+   "n": 120,
+   "solved": 0,
+   "accuracy": 0.0,
+   "source": "this session; corroborates E280 0/120"
+  },
+  "cladder_v1": {
+   "n": 10560,
+   "accuracy": 0.9407,
+   "scope": "narrow symbolic causal QA; not general intelligence"
+  },
+  "humaneval": {
+   "n": 156,
+   "accuracy": 0.923,
+   "scope": "Claude Haiku 4.5 external model; CAIN governed repair +1; halted at credit exhaustion; not CAIN's own capability"
+  }
+ },
+ "rsi": {
+  "second_order": "contested/negative (PRS-1, META-1, IOP-2, ORG-1, CLW); FRD-1: no capability gain since CSP-2",
+  "replicated_gain": 0.0,
+  "external_reproductions": 0
+ },
+ "superorganism": {
+  "e356": "governed collective correctness under Byzantine error only",
+  "e155": "general colony-vs-single-researcher superiority NOT supported"
+ },
+ "external_attestations": 0,
+ "independent_frontier_metric": false,
+ "verdict": "AGI_RSI_SUPERORGANISM_NOT_SUPPORTED_BY_EVIDENCE",
+ "note": "The name is an owner-directed research identity and a hypothesis under test, not a measured capability. The mandatory status line remains AGI: NOT ESTABLISHED - RSI: EXPERIMENTAL."
+}

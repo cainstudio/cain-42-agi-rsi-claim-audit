@@ -1,0 +1,2094 @@
+{
+ "arc1": {
+  "n": 400,
+  "solved": 2,
+  "rows": [
+   {
+    "task": "00576224",
+    "solved": false
+   },
+   {
+    "task": "009d5c81",
+    "solved": false
+   },
+   {
+    "task": "00dbd492",
+    "solved": false
+   },
+   {
+    "task": "03560426",
+    "solved": false
+   },
+   {
+    "task": "05a7bcf2",
+    "solved": false
+   },
+   {
+    "task": "0607ce86",
+    "solved": false
+   },
+   {
+    "task": "0692e18c",
+    "solved": false
+   },
+   {
+    "task": "070dd51e",
+    "solved": false
+   },
+   {
+    "task": "08573cc6",
+    "solved": false
+   },
+   {
+    "task": "0934a4d8",
+    "solved": false
+   },
+   {
+    "task": "09c534e7",
+    "solved": false
+   },
+   {
+    "task": "0a1d4ef5",
+    "solved": false
+   },
+   {
+    "task": "0a2355a6",
+    "solved": false
+   },
+   {
+    "task": "0b17323b",
+    "solved": false
+   },
+   {
+    "task": "0bb8deee",
+    "solved": false
+   },
+   {
+    "task": "0becf7df",
+    "solved": false
+   },
+   {
+    "task": "0c786b71",
+    "solved": false
+   },
+   {
+    "task": "0c9aba6e",
+    "solved": false
+   },
+   {
+    "task": "0d87d2a6",
+    "solved": false
+   },
+   {
+    "task": "0e671a1a",
+    "solved": false
+   },
+   {
+    "task": "0f63c0b9",
+    "solved": false
+   },
+   {
+    "task": "103eff5b",
+    "solved": false
+   },
+   {
+    "task": "11e1fe23",
+    "solved": false
+   },
+   {
+    "task": "12422b43",
+    "solved": false
+   },
+   {
+    "task": "12997ef3",
+    "solved": false
+   },
+   {
+    "task": "12eac192",
+    "solved": false
+   },
+   {
+    "task": "136b0064",
+    "solved": false
+   },
+   {
+    "task": "13713586",
+    "solved": false
+   },
+   {
+    "task": "137f0df0",
+    "solved": false
+   },
+   {
+    "task": "140c817e",
+    "solved": false
+   },
+   {
+    "task": "14754a24",
+    "solved": false
+   },
+   {
+    "task": "15113be4",
+    "solved": false
+   },
+   {
+    "task": "15663ba9",
+    "solved": false
+   },
+   {
+    "task": "15696249",
+    "solved": false
+   },
+   {
+    "task": "16b78196",
+    "solved": false
+   },
+   {
+    "task": "17b80ad2",
+    "solved": false
+   },
+   {
+    "task": "17cae0c1",
+    "solved": false
+   },
+   {
+    "task": "18419cfa",
+    "solved": false
+   },
+   {
+    "task": "184a9768",
+    "solved": false
+   },
+   {
+    "task": "195ba7dc",
+    "solved": false
+   },
+   {
+    "task": "1990f7a8",
+    "solved": false
+   },
+   {
+    "task": "19bb5feb",
+    "solved": false
+   },
+   {
+    "task": "1a2e2828",
+    "solved": false
+   },
+   {
+    "task": "1a6449f1",
+    "solved": false
+   },
+   {
+    "task": "1acc24af",
+    "solved": false
+   },
+   {
+    "task": "1c02dbbe",
+    "solved": false
+   },
+   {
+    "task": "1c0d0a4b",
+    "solved": false
+   },
+   {
+    "task": "1c56ad9f",
+    "solved": false
+   },
+   {
+    "task": "1d0a4b61",
+    "solved": false
+   },
+   {
+    "task": "1d398264",
+    "solved": false
+   },
+   {
+    "task": "1da012fc",
+    "solved": false
+   },
+   {
+    "task": "1e81d6f9",
+    "solved": false
+   },
+   {
+    "task": "1e97544e",
+    "solved": false
+   },
+   {
+    "task": "2037f2c7",
+    "solved": false
+   },
+   {
+    "task": "2072aba6",
+    "solved": false
+   },
+   {
+    "task": "20818e16",
+    "solved": false
+   },
+   {
+    "task": "20981f0e",
+    "solved": false
+   },
+   {
+    "task": "212895b5",
+    "solved": false
+   },
+   {
+    "task": "21f83797",
+    "solved": false
+   },
+   {
+    "task": "22a4bbc2",
+    "solved": false
+   },
+   {
+    "task": "25094a63",
+    "solved": false
+   },
+   {
+    "task": "2546ccf6",
+    "solved": false
+   },
+   {
+    "task": "256b0a75",
+    "solved": false
+   },
+   {
+    "task": "2685904e",
+    "solved": false
+   },
+   {
+    "task": "2697da3f",
+    "solved": false
+   },
+   {
+    "task": "2753e76c",
+    "solved": false
+   },
+   {
+    "task": "27a77e38",
+    "solved": false
+   },
+   {
+    "task": "27f8ce4f",
+    "solved": false
+   },
+   {
+    "task": "281123b4",
+    "solved": false
+   },
+   {
+    "task": "292dd178",
+    "solved": false
+   },
+   {
+    "task": "29700607",
+    "solved": false
+   },
+   {
+    "task": "2a5f8217",
+    "solved": false
+   },
+   {
+    "task": "2b01abd0",
+    "solved": false
+   },
+   {
+    "task": "2c0b0aff",
+    "solved": false
+   },
+   {
+    "task": "2c737e39",
+    "solved": false
+   },
+   {
+    "task": "2f0c5170",
+    "solved": false
+   },
+   {
+    "task": "310f3251",
+    "solved": false
+   },
+   {
+    "task": "3194b014",
+    "solved": false
+   },
+   {
+    "task": "319f2597",
+    "solved": false
+   },
+   {
+    "task": "31adaf00",
+    "solved": false
+   },
+   {
+    "task": "31d5ba1a",
+    "solved": false
+   },
+   {
+    "task": "32e9702f",
+    "solved": false
+   },
+   {
+    "task": "332efdb3",
+    "solved": false
+   },
+   {
+    "task": "3391f8c0",
+    "solved": false
+   },
+   {
+    "task": "33b52de3",
+    "solved": false
+   },
+   {
+    "task": "3490cc26",
+    "solved": false
+   },
+   {
+    "task": "34b99a2b",
+    "solved": false
+   },
+   {
+    "task": "351d6448",
+    "solved": false
+   },
+   {
+    "task": "358ba94e",
+    "solved": false
+   },
+   {
+    "task": "37d3e8b2",
+    "solved": false
+   },
+   {
+    "task": "3979b1a8",
+    "solved": false
+   },
+   {
+    "task": "3a301edc",
+    "solved": false
+   },
+   {
+    "task": "3b4c2228",
+    "solved": false
+   },
+   {
+    "task": "3d31c5b3",
+    "solved": false
+   },
+   {
+    "task": "3ed85e70",
+    "solved": false
+   },
+   {
+    "task": "3ee1011a",
+    "solved": false
+   },
+   {
+    "task": "3f23242b",
+    "solved": false
+   },
+   {
+    "task": "40f6cd08",
+    "solved": false
+   },
+   {
+    "task": "414297c0",
+    "solved": false
+   },
+   {
+    "task": "423a55dc",
+    "solved": false
+   },
+   {
+    "task": "42918530",
+    "solved": false
+   },
+   {
+    "task": "42a15761",
+    "solved": false
+   },
+   {
+    "task": "4364c1c4",
+    "solved": false
+   },
+   {
+    "task": "456873bc",
+    "solved": false
+   },
+   {
+    "task": "45737921",
+    "solved": false
+   },
+   {
+    "task": "45bbe264",
+    "solved": false
+   },
+   {
+    "task": "477d2879",
+    "solved": false
+   },
+   {
+    "task": "47996f11",
+    "solved": false
+   },
+   {
+    "task": "48131b3c",
+    "solved": false
+   },
+   {
+    "task": "4852f2fa",
+    "solved": false
+   },
+   {
+    "task": "48f8583b",
+    "solved": false
+   },
+   {
+    "task": "4aab4007",
+    "solved": false
+   },
+   {
+    "task": "4acc7107",
+    "solved": false
+   },
+   {
+    "task": "4b6b68e5",
+    "solved": false
+   },
+   {
+    "task": "4c177718",
+    "solved": false
+   },
+   {
+    "task": "4cd1b7b2",
+    "solved": false
+   },
+   {
+    "task": "4e45f183",
+    "solved": false
+   },
+   {
+    "task": "4e469f39",
+    "solved": false
+   },
+   {
+    "task": "4f537728",
+    "solved": false
+   },
+   {
+    "task": "4ff4c9da",
+    "solved": false
+   },
+   {
+    "task": "505fff84",
+    "solved": false
+   },
+   {
+    "task": "506d28a5",
+    "solved": false
+   },
+   {
+    "task": "50a16a69",
+    "solved": false
+   },
+   {
+    "task": "50aad11f",
+    "solved": false
+   },
+   {
+    "task": "50f325b5",
+    "solved": false
+   },
+   {
+    "task": "516b51b7",
+    "solved": false
+   },
+   {
+    "task": "5207a7b5",
+    "solved": false
+   },
+   {
+    "task": "5289ad53",
+    "solved": false
+   },
+   {
+    "task": "52fd389e",
+    "solved": false
+   },
+   {
+    "task": "54db823b",
+    "solved": false
+   },
+   {
+    "task": "55059096",
+    "solved": false
+   },
+   {
+    "task": "551d5bf1",
+    "solved": false
+   },
+   {
+    "task": "55783887",
+    "solved": false
+   },
+   {
+    "task": "575b1a71",
+    "solved": false
+   },
+   {
+    "task": "5783df64",
+    "solved": false
+   },
+   {
+    "task": "5833af48",
+    "solved": false
+   },
+   {
+    "task": "58743b76",
+    "solved": false
+   },
+   {
+    "task": "58e15b12",
+    "solved": false
+   },
+   {
+    "task": "59341089",
+    "solved": false
+   },
+   {
+    "task": "5a5a2103",
+    "solved": false
+   },
+   {
+    "task": "5af49b42",
+    "solved": false
+   },
+   {
+    "task": "5b526a93",
+    "solved": false
+   },
+   {
+    "task": "5b692c0f",
+    "solved": false
+   },
+   {
+    "task": "5b6cbef5",
+    "solved": false
+   },
+   {
+    "task": "5d2a5c43",
+    "solved": false
+   },
+   {
+    "task": "5ffb2104",
+    "solved": false
+   },
+   {
+    "task": "604001fa",
+    "solved": false
+   },
+   {
+    "task": "60a26a3e",
+    "solved": false
+   },
+   {
+    "task": "60c09cac",
+    "solved": true
+   },
+   {
+    "task": "626c0bcc",
+    "solved": false
+   },
+   {
+    "task": "62ab2642",
+    "solved": false
+   },
+   {
+    "task": "62b74c02",
+    "solved": false
+   },
+   {
+    "task": "639f5a19",
+    "solved": false
+   },
+   {
+    "task": "642248e4",
+    "solved": false
+   },
+   {
+    "task": "642d658d",
+    "solved": false
+   },
+   {
+    "task": "64a7c07e",
+    "solved": false
+   },
+   {
+    "task": "66e6c45b",
+    "solved": false
+   },
+   {
+    "task": "66f2d22f",
+    "solved": false
+   },
+   {
+    "task": "67636eac",
+    "solved": false
+   },
+   {
+    "task": "67b4a34d",
+    "solved": false
+   },
+   {
+    "task": "67c52801",
+    "solved": false
+   },
+   {
+    "task": "68b67ca3",
+    "solved": true
+   },
+   {
+    "task": "692cd3b6",
+    "solved": false
+   },
+   {
+    "task": "695367ec",
+    "solved": false
+   },
+   {
+    "task": "696d4842",
+    "solved": false
+   },
+   {
+    "task": "69889d6e",
+    "solved": false
+   },
+   {
+    "task": "6a11f6da",
+    "solved": false
+   },
+   {
+    "task": "6ad5bdfd",
+    "solved": false
+   },
+   {
+    "task": "6df30ad6",
+    "solved": false
+   },
+   {
+    "task": "6ea4a07e",
+    "solved": false
+   },
+   {
+    "task": "6f473927",
+    "solved": false
+   },
+   {
+    "task": "7039b2d7",
+    "solved": false
+   },
+   {
+    "task": "705a3229",
+    "solved": false
+   },
+   {
+    "task": "712bf12e",
+    "solved": false
+   },
+   {
+    "task": "72207abc",
+    "solved": false
+   },
+   {
+    "task": "72a961c9",
+    "solved": false
+   },
+   {
+    "task": "73182012",
+    "solved": false
+   },
+   {
+    "task": "73c3b0d8",
+    "solved": false
+   },
+   {
+    "task": "73ccf9c2",
+    "solved": false
+   },
+   {
+    "task": "759f3fd3",
+    "solved": false
+   },
+   {
+    "task": "762cd429",
+    "solved": false
+   },
+   {
+    "task": "770cc55f",
+    "solved": false
+   },
+   {
+    "task": "782b5218",
+    "solved": false
+   },
+   {
+    "task": "79369cc6",
+    "solved": false
+   },
+   {
+    "task": "7953d61e",
+    "solved": false
+   },
+   {
+    "task": "79fb03f4",
+    "solved": false
+   },
+   {
+    "task": "7bb29440",
+    "solved": false
+   },
+   {
+    "task": "7c8af763",
+    "solved": false
+   },
+   {
+    "task": "7c9b52a0",
+    "solved": false
+   },
+   {
+    "task": "7d18a6fb",
+    "solved": false
+   },
+   {
+    "task": "7d1f7ee8",
+    "solved": false
+   },
+   {
+    "task": "7d419a02",
+    "solved": false
+   },
+   {
+    "task": "7e02026e",
+    "solved": false
+   },
+   {
+    "task": "7ee1c6ea",
+    "solved": false
+   },
+   {
+    "task": "817e6c09",
+    "solved": false
+   },
+   {
+    "task": "81c0276b",
+    "solved": false
+   },
+   {
+    "task": "833dafe3",
+    "solved": false
+   },
+   {
+    "task": "845d6e51",
+    "solved": false
+   },
+   {
+    "task": "84db8fc4",
+    "solved": false
+   },
+   {
+    "task": "84f2aca1",
+    "solved": false
+   },
+   {
+    "task": "8597cfd7",
+    "solved": false
+   },
+   {
+    "task": "85b81ff1",
+    "solved": false
+   },
+   {
+    "task": "85fa5666",
+    "solved": false
+   },
+   {
+    "task": "8719f442",
+    "solved": false
+   },
+   {
+    "task": "88207623",
+    "solved": false
+   },
+   {
+    "task": "891232d6",
+    "solved": false
+   },
+   {
+    "task": "896d5239",
+    "solved": false
+   },
+   {
+    "task": "8a371977",
+    "solved": false
+   },
+   {
+    "task": "8b28cd80",
+    "solved": false
+   },
+   {
+    "task": "8ba14f53",
+    "solved": false
+   },
+   {
+    "task": "8cb8642d",
+    "solved": false
+   },
+   {
+    "task": "8dae5dfc",
+    "solved": false
+   },
+   {
+    "task": "8e2edd66",
+    "solved": false
+   },
+   {
+    "task": "8ee62060",
+    "solved": false
+   },
+   {
+    "task": "8fbca751",
+    "solved": false
+   },
+   {
+    "task": "90347967",
+    "solved": false
+   },
+   {
+    "task": "903d1b4a",
+    "solved": false
+   },
+   {
+    "task": "9110e3c5",
+    "solved": false
+   },
+   {
+    "task": "917bccba",
+    "solved": false
+   },
+   {
+    "task": "929ab4e9",
+    "solved": false
+   },
+   {
+    "task": "92e50de0",
+    "solved": false
+   },
+   {
+    "task": "9356391f",
+    "solved": false
+   },
+   {
+    "task": "93b4f4b3",
+    "solved": false
+   },
+   {
+    "task": "93c31fbe",
+    "solved": false
+   },
+   {
+    "task": "94133066",
+    "solved": false
+   },
+   {
+    "task": "94414823",
+    "solved": false
+   },
+   {
+    "task": "94be5b80",
+    "solved": false
+   },
+   {
+    "task": "95a58926",
+    "solved": false
+   },
+   {
+    "task": "963f59bc",
+    "solved": false
+   },
+   {
+    "task": "96a8c0cd",
+    "solved": false
+   },
+   {
+    "task": "97239e3d",
+    "solved": false
+   },
+   {
+    "task": "9772c176",
+    "solved": false
+   },
+   {
+    "task": "981571dc",
+    "solved": false
+   },
+   {
+    "task": "992798f6",
+    "solved": false
+   },
+   {
+    "task": "99306f82",
+    "solved": false
+   },
+   {
+    "task": "9a4bb226",
+    "solved": false
+   },
+   {
+    "task": "9b2a60aa",
+    "solved": false
+   },
+   {
+    "task": "9b365c51",
+    "solved": false
+   },
+   {
+    "task": "9b4c17c4",
+    "solved": false
+   },
+   {
+    "task": "9bebae7a",
+    "solved": false
+   },
+   {
+    "task": "9c1e755f",
+    "solved": false
+   },
+   {
+    "task": "9c56f360",
+    "solved": false
+   },
+   {
+    "task": "9caba7c3",
+    "solved": false
+   },
+   {
+    "task": "9ddd00f0",
+    "solved": false
+   },
+   {
+    "task": "9def23fe",
+    "solved": false
+   },
+   {
+    "task": "9f27f097",
+    "solved": false
+   },
+   {
+    "task": "a04b2602",
+    "solved": false
+   },
+   {
+    "task": "a096bf4d",
+    "solved": false
+   },
+   {
+    "task": "a3f84088",
+    "solved": false
+   },
+   {
+    "task": "a406ac07",
+    "solved": false
+   },
+   {
+    "task": "a57f2f04",
+    "solved": false
+   },
+   {
+    "task": "a59b95c0",
+    "solved": false
+   },
+   {
+    "task": "a680ac02",
+    "solved": false
+   },
+   {
+    "task": "a8610ef7",
+    "solved": false
+   },
+   {
+    "task": "a934301b",
+    "solved": false
+   },
+   {
+    "task": "aa18de87",
+    "solved": false
+   },
+   {
+    "task": "aa300dc3",
+    "solved": false
+   },
+   {
+    "task": "aa4ec2a5",
+    "solved": false
+   },
+   {
+    "task": "aab50785",
+    "solved": false
+   },
+   {
+    "task": "ac0c5833",
+    "solved": false
+   },
+   {
+    "task": "ac2e8ecf",
+    "solved": false
+   },
+   {
+    "task": "ac3e2b04",
+    "solved": false
+   },
+   {
+    "task": "ac605cbb",
+    "solved": false
+   },
+   {
+    "task": "ad7e01d0",
+    "solved": false
+   },
+   {
+    "task": "ae58858e",
+    "solved": false
+   },
+   {
+    "task": "aee291af",
+    "solved": false
+   },
+   {
+    "task": "af22c60d",
+    "solved": false
+   },
+   {
+    "task": "af24b4cc",
+    "solved": false
+   },
+   {
+    "task": "b0722778",
+    "solved": false
+   },
+   {
+    "task": "b0f4d537",
+    "solved": false
+   },
+   {
+    "task": "b15fca0b",
+    "solved": false
+   },
+   {
+    "task": "b1fc8b8e",
+    "solved": false
+   },
+   {
+    "task": "b20f7c8b",
+    "solved": false
+   },
+   {
+    "task": "b457fec5",
+    "solved": false
+   },
+   {
+    "task": "b4a43f3b",
+    "solved": false
+   },
+   {
+    "task": "b7999b51",
+    "solved": false
+   },
+   {
+    "task": "b7cb93ac",
+    "solved": false
+   },
+   {
+    "task": "b7f8a4d8",
+    "solved": false
+   },
+   {
+    "task": "b7fb29bc",
+    "solved": false
+   },
+   {
+    "task": "b942fd60",
+    "solved": false
+   },
+   {
+    "task": "b9630600",
+    "solved": false
+   },
+   {
+    "task": "ba9d41b8",
+    "solved": false
+   },
+   {
+    "task": "baf41dbf",
+    "solved": false
+   },
+   {
+    "task": "bb52a14b",
+    "solved": false
+   },
+   {
+    "task": "bbb1b8b6",
+    "solved": false
+   },
+   {
+    "task": "bc4146bd",
+    "solved": false
+   },
+   {
+    "task": "bcb3040b",
+    "solved": false
+   },
+   {
+    "task": "bd14c3bf",
+    "solved": false
+   },
+   {
+    "task": "be03b35f",
+    "solved": false
+   },
+   {
+    "task": "bf32578f",
+    "solved": false
+   },
+   {
+    "task": "bf699163",
+    "solved": false
+   },
+   {
+    "task": "bf89d739",
+    "solved": false
+   },
+   {
+    "task": "c074846d",
+    "solved": false
+   },
+   {
+    "task": "c1990cce",
+    "solved": false
+   },
+   {
+    "task": "c3202e5a",
+    "solved": false
+   },
+   {
+    "task": "c35c1b4c",
+    "solved": false
+   },
+   {
+    "task": "c48954c1",
+    "solved": false
+   },
+   {
+    "task": "c62e2108",
+    "solved": false
+   },
+   {
+    "task": "c64f1187",
+    "solved": false
+   },
+   {
+    "task": "c658a4bd",
+    "solved": false
+   },
+   {
+    "task": "c663677b",
+    "solved": false
+   },
+   {
+    "task": "c6e1b8da",
+    "solved": false
+   },
+   {
+    "task": "c7d4e6ad",
+    "solved": false
+   },
+   {
+    "task": "c87289bb",
+    "solved": false
+   },
+   {
+    "task": "c8b7cc0f",
+    "solved": false
+   },
+   {
+    "task": "c92b942c",
+    "solved": false
+   },
+   {
+    "task": "c97c0139",
+    "solved": false
+   },
+   {
+    "task": "ca8de6ea",
+    "solved": false
+   },
+   {
+    "task": "ca8f78db",
+    "solved": false
+   },
+   {
+    "task": "cad67732",
+    "solved": false
+   },
+   {
+    "task": "cb227835",
+    "solved": false
+   },
+   {
+    "task": "ccd554ac",
+    "solved": false
+   },
+   {
+    "task": "cd3c21df",
+    "solved": false
+   },
+   {
+    "task": "ce039d91",
+    "solved": false
+   },
+   {
+    "task": "ce8d95cc",
+    "solved": false
+   },
+   {
+    "task": "cf133acc",
+    "solved": false
+   },
+   {
+    "task": "cfb2ce5a",
+    "solved": false
+   },
+   {
+    "task": "d017b73f",
+    "solved": false
+   },
+   {
+    "task": "d19f7514",
+    "solved": false
+   },
+   {
+    "task": "d282b262",
+    "solved": false
+   },
+   {
+    "task": "d2acf2cb",
+    "solved": false
+   },
+   {
+    "task": "d304284e",
+    "solved": false
+   },
+   {
+    "task": "d37a1ef5",
+    "solved": false
+   },
+   {
+    "task": "d47aa2ff",
+    "solved": false
+   },
+   {
+    "task": "d492a647",
+    "solved": false
+   },
+   {
+    "task": "d4b1c2b1",
+    "solved": false
+   },
+   {
+    "task": "d4c90558",
+    "solved": false
+   },
+   {
+    "task": "d56f2372",
+    "solved": false
+   },
+   {
+    "task": "d5c634a2",
+    "solved": false
+   },
+   {
+    "task": "d931c21c",
+    "solved": false
+   },
+   {
+    "task": "d94c3b52",
+    "solved": false
+   },
+   {
+    "task": "da2b0fe3",
+    "solved": false
+   },
+   {
+    "task": "da515329",
+    "solved": false
+   },
+   {
+    "task": "dc2aa30b",
+    "solved": false
+   },
+   {
+    "task": "dc2e9a9d",
+    "solved": false
+   },
+   {
+    "task": "dd2401ed",
+    "solved": false
+   },
+   {
+    "task": "de493100",
+    "solved": false
+   },
+   {
+    "task": "df8cc377",
+    "solved": false
+   },
+   {
+    "task": "e0fb7511",
+    "solved": false
+   },
+   {
+    "task": "e133d23d",
+    "solved": false
+   },
+   {
+    "task": "e1baa8a4",
+    "solved": false
+   },
+   {
+    "task": "e1d2900e",
+    "solved": false
+   },
+   {
+    "task": "e2092e0c",
+    "solved": false
+   },
+   {
+    "task": "e21a174a",
+    "solved": false
+   },
+   {
+    "task": "e345f17b",
+    "solved": false
+   },
+   {
+    "task": "e4075551",
+    "solved": false
+   },
+   {
+    "task": "e41c6fd3",
+    "solved": false
+   },
+   {
+    "task": "e57337a4",
+    "solved": false
+   },
+   {
+    "task": "e5790162",
+    "solved": false
+   },
+   {
+    "task": "e5c44e8f",
+    "solved": false
+   },
+   {
+    "task": "e619ca6e",
+    "solved": false
+   },
+   {
+    "task": "e633a9e5",
+    "solved": false
+   },
+   {
+    "task": "e66aafb8",
+    "solved": false
+   },
+   {
+    "task": "e681b708",
+    "solved": false
+   },
+   {
+    "task": "e69241bd",
+    "solved": false
+   },
+   {
+    "task": "e6de6e8f",
+    "solved": false
+   },
+   {
+    "task": "e74e1818",
+    "solved": false
+   },
+   {
+    "task": "e760a62e",
+    "solved": false
+   },
+   {
+    "task": "e7639916",
+    "solved": false
+   },
+   {
+    "task": "e78887d1",
+    "solved": false
+   },
+   {
+    "task": "e7a25a18",
+    "solved": false
+   },
+   {
+    "task": "e7b06bea",
+    "solved": false
+   },
+   {
+    "task": "e7dd8335",
+    "solved": false
+   },
+   {
+    "task": "e872b94a",
+    "solved": false
+   },
+   {
+    "task": "e88171ec",
+    "solved": false
+   },
+   {
+    "task": "e95e3d8e",
+    "solved": false
+   },
+   {
+    "task": "e99362f0",
+    "solved": false
+   },
+   {
+    "task": "e9ac8c9e",
+    "solved": false
+   },
+   {
+    "task": "e9b4f6fc",
+    "solved": false
+   },
+   {
+    "task": "e9bb6954",
+    "solved": false
+   },
+   {
+    "task": "e9c9d9a1",
+    "solved": false
+   },
+   {
+    "task": "ea959feb",
+    "solved": false
+   },
+   {
+    "task": "ea9794b1",
+    "solved": false
+   },
+   {
+    "task": "ecaa0ec1",
+    "solved": false
+   },
+   {
+    "task": "ed74f2f2",
+    "solved": false
+   },
+   {
+    "task": "ed98d772",
+    "solved": false
+   },
+   {
+    "task": "ef26cbf6",
+    "solved": false
+   },
+   {
+    "task": "f0afb749",
+    "solved": false
+   },
+   {
+    "task": "f0df5ff0",
+    "solved": false
+   },
+   {
+    "task": "f21745ec",
+    "solved": false
+   },
+   {
+    "task": "f3b10344",
+    "solved": false
+   },
+   {
+    "task": "f3cdc58f",
+    "solved": false
+   },
+   {
+    "task": "f3e62deb",
+    "solved": false
+   },
+   {
+    "task": "f4081712",
+    "solved": false
+   },
+   {
+    "task": "f45f5ca7",
+    "solved": false
+   },
+   {
+    "task": "f5aa3634",
+    "solved": false
+   },
+   {
+    "task": "f5c89df1",
+    "solved": false
+   },
+   {
+    "task": "f823c43c",
+    "solved": false
+   },
+   {
+    "task": "f83cb3f6",
+    "solved": false
+   },
+   {
+    "task": "f8be4b64",
+    "solved": false
+   },
+   {
+    "task": "f9a67cb5",
+    "solved": false
+   },
+   {
+    "task": "f9d67f8b",
+    "solved": false
+   },
+   {
+    "task": "fafd9572",
+    "solved": false
+   },
+   {
+    "task": "fb791726",
+    "solved": false
+   },
+   {
+    "task": "fc754716",
+    "solved": false
+   },
+   {
+    "task": "fd096ab6",
+    "solved": false
+   },
+   {
+    "task": "fd4b2b02",
+    "solved": false
+   },
+   {
+    "task": "fe9372f3",
+    "solved": false
+   },
+   {
+    "task": "fea12743",
+    "solved": false
+   },
+   {
+    "task": "ff72ca3e",
+    "solved": false
+   }
+  ]
+ },
+ "arc2": {
+  "n": 120,
+  "solved": 0,
+  "rows": [
+   {
+    "task": "0934a4d8",
+    "solved": false
+   },
+   {
+    "task": "135a2760",
+    "solved": false
+   },
+   {
+    "task": "136b0064",
+    "solved": false
+   },
+   {
+    "task": "13e47133",
+    "solved": false
+   },
+   {
+    "task": "142ca369",
+    "solved": false
+   },
+   {
+    "task": "16b78196",
+    "solved": false
+   },
+   {
+    "task": "16de56c4",
+    "solved": false
+   },
+   {
+    "task": "1818057f",
+    "solved": false
+   },
+   {
+    "task": "195c6913",
+    "solved": false
+   },
+   {
+    "task": "1ae2feb7",
+    "solved": false
+   },
+   {
+    "task": "20270e3b",
+    "solved": false
+   },
+   {
+    "task": "20a9e565",
+    "solved": false
+   },
+   {
+    "task": "21897d95",
+    "solved": false
+   },
+   {
+    "task": "221dfab4",
+    "solved": false
+   },
+   {
+    "task": "247ef758",
+    "solved": false
+   },
+   {
+    "task": "269e22fb",
+    "solved": false
+   },
+   {
+    "task": "271d71e2",
+    "solved": false
+   },
+   {
+    "task": "28a6681f",
+    "solved": false
+   },
+   {
+    "task": "291dc1e1",
+    "solved": false
+   },
+   {
+    "task": "2b83f449",
+    "solved": false
+   },
+   {
+    "task": "2ba387bc",
+    "solved": false
+   },
+   {
+    "task": "2c181942",
+    "solved": false
+   },
+   {
+    "task": "2d0172a1",
+    "solved": false
+   },
+   {
+    "task": "31f7f899",
+    "solved": false
+   },
+   {
+    "task": "332f06d7",
+    "solved": false
+   },
+   {
+    "task": "35ab12c3",
+    "solved": false
+   },
+   {
+    "task": "36a08778",
+    "solved": false
+   },
+   {
+    "task": "38007db0",
+    "solved": false
+   },
+   {
+    "task": "3a25b0d8",
+    "solved": false
+   },
+   {
+    "task": "3dc255db",
+    "solved": false
+   },
+   {
+    "task": "3e6067c3",
+    "solved": false
+   },
+   {
+    "task": "409aa875",
+    "solved": false
+   },
+   {
+    "task": "446ef5d2",
+    "solved": false
+   },
+   {
+    "task": "45a5af55",
+    "solved": false
+   },
+   {
+    "task": "4a21e3da",
+    "solved": false
+   },
+   {
+    "task": "4c3d4a41",
+    "solved": false
+   },
+   {
+    "task": "4c416de3",
+    "solved": false
+   },
+   {
+    "task": "4c7dc4dd",
+    "solved": false
+   },
+   {
+    "task": "4e34c42c",
+    "solved": false
+   },
+   {
+    "task": "53fb4810",
+    "solved": false
+   },
+   {
+    "task": "5545f144",
+    "solved": false
+   },
+   {
+    "task": "581f7754",
+    "solved": false
+   },
+   {
+    "task": "58490d8a",
+    "solved": false
+   },
+   {
+    "task": "58f5dbd5",
+    "solved": false
+   },
+   {
+    "task": "5961cc34",
+    "solved": false
+   },
+   {
+    "task": "5dbc8537",
+    "solved": false
+   },
+   {
+    "task": "62593bfd",
+    "solved": false
+   },
+   {
+    "task": "64efde09",
+    "solved": false
+   },
+   {
+    "task": "65b59efc",
+    "solved": false
+   },
+   {
+    "task": "67e490f4",
+    "solved": false
+   },
+   {
+    "task": "6e453dd6",
+    "solved": false
+   },
+   {
+    "task": "6e4f6532",
+    "solved": false
+   },
+   {
+    "task": "6ffbe589",
+    "solved": false
+   },
+   {
+    "task": "71e489b6",
+    "solved": false
+   },
+   {
+    "task": "7491f3cf",
+    "solved": false
+   },
+   {
+    "task": "7666fa5d",
+    "solved": false
+   },
+   {
+    "task": "78332cb0",
+    "solved": false
+   },
+   {
+    "task": "7b0280bc",
+    "solved": false
+   },
+   {
+    "task": "7b3084d4",
+    "solved": false
+   },
+   {
+    "task": "7b5033c1",
+    "solved": false
+   },
+   {
+    "task": "7b80bb43",
+    "solved": false
+   },
+   {
+    "task": "7c66cb00",
+    "solved": false
+   },
+   {
+    "task": "7ed72f31",
+    "solved": false
+   },
+   {
+    "task": "800d221b",
+    "solved": false
+   },
+   {
+    "task": "80a900e0",
+    "solved": false
+   },
+   {
+    "task": "8698868d",
+    "solved": false
+   },
+   {
+    "task": "88bcf3b4",
+    "solved": false
+   },
+   {
+    "task": "88e364bc",
+    "solved": false
+   },
+   {
+    "task": "89565ca0",
+    "solved": false
+   },
+   {
+    "task": "898e7135",
+    "solved": false
+   },
+   {
+    "task": "8b7bacbf",
+    "solved": false
+   },
+   {
+    "task": "8b9c3697",
+    "solved": false
+   },
+   {
+    "task": "8e5c0c38",
+    "solved": false
+   },
+   {
+    "task": "8f215267",
+    "solved": false
+   },
+   {
+    "task": "8f3a5a89",
+    "solved": false
+   },
+   {
+    "task": "9385bd28",
+    "solved": false
+   },
+   {
+    "task": "97d7923e",
+    "solved": false
+   },
+   {
+    "task": "981571dc",
+    "solved": false
+   },
+   {
+    "task": "9aaea919",
+    "solved": false
+   },
+   {
+    "task": "9bbf930d",
+    "solved": false
+   },
+   {
+    "task": "a251c730",
+    "solved": false
+   },
+   {
+    "task": "a25697e4",
+    "solved": false
+   },
+   {
+    "task": "a32d8b75",
+    "solved": false
+   },
+   {
+    "task": "a395ee82",
+    "solved": false
+   },
+   {
+    "task": "a47bf94d",
+    "solved": false
+   },
+   {
+    "task": "a6f40cea",
+    "solved": false
+   },
+   {
+    "task": "aa4ec2a5",
+    "solved": false
+   },
+   {
+    "task": "abc82100",
+    "solved": false
+   },
+   {
+    "task": "b0039139",
+    "solved": false
+   },
+   {
+    "task": "b10624e5",
+    "solved": false
+   },
+   {
+    "task": "b5ca7ac4",
+    "solved": false
+   },
+   {
+    "task": "b6f77b65",
+    "solved": false
+   },
+   {
+    "task": "b99e7126",
+    "solved": false
+   },
+   {
+    "task": "b9e38dc0",
+    "solved": false
+   },
+   {
+    "task": "bf45cf4b",
+    "solved": false
+   },
+   {
+    "task": "c4d067a0",
+    "solved": false
+   },
+   {
+    "task": "c7f57c3e",
+    "solved": false
+   },
+   {
+    "task": "cb2d8a2c",
+    "solved": false
+   },
+   {
+    "task": "cbebaa4b",
+    "solved": false
+   },
+   {
+    "task": "d35bdbdc",
+    "solved": false
+   },
+   {
+    "task": "d59b0160",
+    "solved": false
+   },
+   {
+    "task": "d8e07eb2",
+    "solved": false
+   },
+   {
+    "task": "da515329",
+    "solved": false
+   },
+   {
+    "task": "db0c5428",
+    "solved": false
+   },
+   {
+    "task": "db695cfb",
+    "solved": false
+   },
+   {
+    "task": "dbff022c",
+    "solved": false
+   },
+   {
+    "task": "dd6b8c4b",
+    "solved": false
+   },
+   {
+    "task": "de809cff",
+    "solved": false
+   },
+   {
+    "task": "dfadab01",
+    "solved": false
+   },
+   {
+    "task": "e12f9a14",
+    "solved": false
+   },
+   {
+    "task": "e3721c99",
+    "solved": false
+   },
+   {
+    "task": "e376de54",
+    "solved": false
+   },
+   {
+    "task": "e8686506",
+    "solved": false
+   },
+   {
+    "task": "e87109e9",
+    "solved": false
+   },
+   {
+    "task": "edb79dae",
+    "solved": false
+   },
+   {
+    "task": "eee78d87",
+    "solved": false
+   },
+   {
+    "task": "f560132c",
+    "solved": false
+   },
+   {
+    "task": "f931b4a8",
+    "solved": false
+   },
+   {
+    "task": "faa9f03d",
+    "solved": false
+   },
+   {
+    "task": "fc7cae8d",
+    "solved": false
+   }
+  ]
+ }
+}

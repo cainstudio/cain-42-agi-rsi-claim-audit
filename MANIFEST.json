@@ -1,0 +1,16 @@
+{
+ "schema": "cain42.name_claim.manifest.v1",
+ "claim": "CAIN-42 is an AGI-RSI superorganism.",
+ "files": {
+  "CLAIM.md": "5d54ad83eb26d5a5bbcf980da3cd373b06f2d0d1fce358aaf562d5689765478a",
+  "EVIDENCE.json": "42ff514cae43cbe90d5f4b1227a945f8ee98edb0416f70454b9612bd224de4de",
+  "ARC_ROWS.json": "dd94d86035a5460810367b90178394ce89dfa140b166a64bfe22068e00802b0c",
+  "check_claim.py": "8ebf81f199728fa31519b1ff257b9f503d49213be7eb078cea2a2fb80c757d26",
+  "witness.py": "564926e3c4507a3574db8cc6e4f4f11f7b9a10287af3c59869ae934a41f7ccd6",
+  "FALSEWORK.json": "f4070dd6e3a99a78a3f54f7a2d9cc17427b8582ca3480296cfe7ccbbac7360a7",
+  "WITNESS_MUTANT.txt": "7e987b353c40cb80f862cacf9a988c44ff9843bcabd8238b1b613053ee8b3d3b",
+  "LOOP.json": "2b7d1361df2a9d374048162ac627e774c791bfc82db79ffcdfcbdc4d32a81827",
+  "README.md": "7ae8ccc2f0ef210b32abbffc693bf199ae191723f1d598cf4db0daafa38d0800",
+  "EVIDENCE_FABRICATED.json": "c9d38eee7b5545a808ccc43bfdd659e7eeeed9c25c2ba57a64806bb0a0bbd4e4"
+ }
+}

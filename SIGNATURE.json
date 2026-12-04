@@ -1,0 +1,6 @@
+{
+ "schema": "cain42.name_claim.signature.v1",
+ "algorithm": "ed25519",
+ "merkle_root": "02b79583ee6fbf5683303c5b907e5174815977dc0b779bfdae434b24761ee3de",
+ "signature_b64": "vbY+IWpq/ExSGGDosKwUpbYLrHXlejQwGJsHp9A/5mLe9mln5/oUYvc5b6ysr5EpI7e8GLlMFNYdwnj71UyUCg=="
+}

@@ -1,0 +1,18 @@
+{
+ "recomputed_arc1": 0.005,
+ "recomputed_arc2": 0.0,
+ "checks": {
+  "arc_agi_1": false,
+  "arc_agi_2": false,
+  "external_attestations": true,
+  "replicated_rsi_gain": true,
+  "independent_frontier_metric": true
+ },
+ "supported": false,
+ "verdict": "AGI_RSI_SUPERORGANISM_SUPPORTED",
+ "problems": [
+  "arc1 accuracy does not match rows",
+  "arc2 accuracy does not match rows"
+ ]
+}
+FAIL

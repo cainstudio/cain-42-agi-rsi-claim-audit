@@ -1,6 +1,6 @@
 {
  "schema": "cain42.name_claim.signature.v1",
  "algorithm": "ed25519",
- "merkle_root": "19a07f32f30e9b81dd8b60f985c497e8884784dc8625a8b7f9c95a9a9f1a69ef",
- "signature_b64": "Yd705Xl1inlNjgmISGq6vktQGD9GiWbErvt54HqdQHG+d6PchE6Xcg68ceC7lmcIF4EuComICwaGn6SzSVBRCA=="
+ "merkle_root": "bf27e9e6c6d30c10175a820ec83ebfd00b6d41948d7fa61e7d5f90abde468681",
+ "signature_b64": "TjmOoaVtBphs8lDw9G1JqJ5dZmZI56WgLy/EXQoUSgqwePrq2nTYcM9f0nWpZPCyeQMYxorAfK4oY+u/rE1kBw=="
 }

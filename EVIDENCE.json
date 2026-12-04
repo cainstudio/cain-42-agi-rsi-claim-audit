@@ -52,5 +52,16 @@
   "DSL baseline 2/400",
   "compositional system 3/400",
   "E280 object-centric DSL 10/400"
- ]
+ ],
+ "frontier_model_subset": {
+  "benchmark": "ARC-AGI-1",
+  "n": 150,
+  "parseable": 34,
+  "exact_parseable": 29,
+  "parseable_accuracy": 0.852941,
+  "lower_bound_attempted": 0.193333,
+  "spend_usd": 1.611858,
+  "status": "BLOCKED_CREDIT",
+  "note": "hash-selected subset; 82 credit-blocked, 26 truncated; 29/34 parseable exact. Not a full-400 score and it does not satisfy the 0.50 full-evaluation criterion."
+ }
 }

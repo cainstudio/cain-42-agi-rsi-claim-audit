@@ -3,7 +3,7 @@
  "claim": "CAIN-42 is an AGI-RSI superorganism.",
  "files": {
   "CLAIM.md": "5d54ad83eb26d5a5bbcf980da3cd373b06f2d0d1fce358aaf562d5689765478a",
-  "EVIDENCE.json": "6d4658d154adb8feeb4e7ea9c6ba60a70cdd7806e6a84810f3da1e1644b9ef1c",
+  "EVIDENCE.json": "e66affca0865a68c81b5835b838732a886a8a93d02118228dcea4ab3ede8f3c1",
   "ARC_ROWS.json": "d59bc3b8d90b41d93557d2e47766ad0c32a15c36e5157c692dcc2909c51f09dc",
   "check_claim.py": "8ebf81f199728fa31519b1ff257b9f503d49213be7eb078cea2a2fb80c757d26",
   "witness.py": "564926e3c4507a3574db8cc6e4f4f11f7b9a10287af3c59869ae934a41f7ccd6",
